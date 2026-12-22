@@ -7,7 +7,7 @@ title: Arizona Grand Canyon Trip — Jan 21–24, 2027
 
 **Four days · Thu Jan 21 – Sun Jan 24, 2027 · Phoenix → Sedona → Page → Upper Antelope Canyon → Grand Canyon → Phoenix**
 
-Mostly driving and easy walks for three adults, including Hari's dad. Must-see places come first; NPS Passport stamps are secondary. Optional stops and swaps are labelled **Optional** and are not confirmed additions. All times are approximate Arizona time.
+Mostly driving and easy walks for Hari, Rajashree Chandar and Hari's dad. Must-see places come first; NPS Passport stamps are secondary. Optional stops and swaps are labelled **Optional** and are not confirmed additions. All times are approximate Arizona time.
 
 <style>
 .trip-fig { margin: 14px 0; }
@@ -41,9 +41,9 @@ Mostly driving and easy walks for three adults, including Hari's dad. Must-see p
 ## Trip at a glance {#trip-at-a-glance}
 
 - **Dates:** Thu Jan 21 – Sun Jan 24, 2027. No Monday return.
-- **Party:** 3 adults, including Hari's dad.
+- **Party:** Hari, Rajashree Chandar and Hari's dad.
 - **Route:** Phoenix → Sedona → Page → Horseshoe Bend → Upper Antelope Canyon → Navajo Bridge → Grand Canyon South Rim → Phoenix.
-- **Flights checked, not booked:** United UA1983, Thu Jan 21, ORD 4:10 PM → Phoenix 7:15 PM; United UA370, Sun Jan 24, Phoenix 5:11 PM → ORD 9:45 PM. Checked Dec 20, 2026 at $1,104 total for three; the fare appeared to be Basic Economy with no carry-on included. Fare type is still undecided.
+- **Flights BOOKED:** United UA1983, Thu Jan 21, ORD 4:10 PM → Phoenix 7:15 PM; United UA370, Sun Jan 24, Phoenix 5:11 PM → ORD 9:45 PM. Basic Economy for three, $1,103.40 total, booked by Rajashree; confirmation is in email, not on this public page. No complimentary seat selection or full-sized carry-on.
 - **Hotels:** Parked for now. When resumed, price one room with two beds in Sedona, Page, and Tusayan or inside Grand Canyon National Park.
 - **Rental car:** Not booked. Planned pickup at Phoenix airport Thursday evening and return Sunday afternoon.
 - **Upper Antelope Canyon:** Reserved Navajo-guided tour required; operator and exact time not booked. Planning assumption is a late-morning Saturday tour.
@@ -148,7 +148,7 @@ Every core and optional stop on one map: 🟤 **Thu Jan 21** (Phoenix → Sedona
 
 | Time | Stop | Notes | Links |
 |---|---|---|---|
-| 4:10–7:15 PM | United UA1983, ORD → Phoenix | Checked, not booked. Late-afternoon outbound as planned. | [Phoenix Sky Harbor](https://www.google.com/maps/search/?api=1&query=Phoenix+Sky+Harbor+International+Airport) |
+| 4:10–7:15 PM | United UA1983, ORD → Phoenix | BOOKED. Basic Economy; confirmation in email. | [Phoenix Sky Harbor](https://www.google.com/maps/search/?api=1&query=Phoenix+Sky+Harbor+International+Airport) |
 | 7:15–8:00 PM | Rental-car pickup | Car not booked yet. | [Phoenix airport rental car center](https://www.google.com/maps/search/?api=1&query=Phoenix+Sky+Harbor+Rental+Car+Center) |
 | 8:00–10:00 PM | Drive Phoenix → Sedona | About 2 hours. Driving Thursday night after arrival is the plan. | [Sedona](https://www.google.com/maps/search/?api=1&query=Sedona+AZ) |
 | ~10:00 PM | Check in and rest | Hotel parked for now; one room with two beds when resumed. | |
@@ -246,7 +246,7 @@ Every core and optional stop on one map: 🟤 **Thu Jan 21** (Phoenix → Sedona
 | 11:30 AM | Leave Grand Canyon | Core return plan. | |
 | 11:30 AM–3:30 PM | Drive Grand Canyon → Phoenix airport | Includes a short fuel/restroom stop. | [Phoenix Sky Harbor](https://www.google.com/maps/search/?api=1&query=Phoenix+Sky+Harbor+International+Airport) |
 | 3:30 PM | Return rental car and check in | | |
-| 5:11–9:45 PM | United UA370, Phoenix → ORD | Checked, not booked. | |
+| 5:11–9:45 PM | United UA370, Phoenix → ORD | BOOKED. Basic Economy; confirmation in email. | |
 
 </div>
 
@@ -263,7 +263,7 @@ Use this only if the Hermit Road section is cut. Montezuma Castle is not confirm
 | <span class="optional">Optional</span> 1:30–2:05 PM | [Montezuma Castle National Monument](https://www.google.com/maps/search/?api=1&query=Montezuma+Castle+National+Monument+AZ) | Paved, mostly level 0.3-mile loop to a five-story cliff dwelling. Passport stamp available. | [Map](https://www.google.com/maps/search/?api=1&query=Montezuma+Castle+National+Monument+AZ) |
 | 2:05–3:20 PM | Drive Montezuma Castle → Phoenix airport | | |
 | 3:20 PM | Return rental car and check in | | |
-| 5:11–9:45 PM | United UA370, Phoenix → ORD | Checked, not booked. | |
+| 5:11–9:45 PM | United UA370, Phoenix → ORD | BOOKED. Basic Economy; confirmation in email. | |
 
 </div>
 
@@ -291,8 +291,8 @@ Stamps are secondary on this trip. Collect them only when the stop is already co
 
 ## Know before you go {#know-before-you-go}
 
-- **Nothing is booked yet:** flights, hotels, rental car and the Upper Antelope Canyon tour all remain open.
-- **Fare type is undecided:** the checked United fare appeared to be Basic Economy with no carry-on included.
+- **Flights are booked; hotels, rental car and the Upper Antelope Canyon tour remain open.**
+- **Basic Economy restrictions:** no complimentary seat selection and no full-sized carry-on; personal item only unless an exception applies.
 - **Hotels are parked:** when resumed, price one room with two beds for three adults.
 - **Upper Antelope Canyon needs a reserved Navajo-guided tour.** The plan assumes a late-morning Saturday tour; exact operator and check-in time will move the afternoon.
 - **Upper Antelope stairs:** about 150 return stairs. Hari thinks his dad can handle them.
@@ -314,7 +314,7 @@ Stamps are secondary on this trip. Collect them only when the stop is already co
 - [ ] Sunscreen and sunglasses
 - [ ] Phone charging cable and car charger
 - [ ] Downloaded offline maps for Sedona, Page and Grand Canyon
-- [ ] Confirmation emails once flights, hotels, rental car and Antelope Canyon are booked
+- [ ] Flight confirmation email; hotel, rental-car and Antelope Canyon confirmations once booked
 
 <script>
 document.querySelectorAll('a[href]').forEach(function (a) {
