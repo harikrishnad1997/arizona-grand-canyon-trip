@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arizona Grand Canyon Trip — Map</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+html,body{height:100%;margin:0;font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+#bar{background:#7a3b12;color:#fff;padding:10px 14px}
+#bar h1{font-size:18px;margin:0 0 2px}
+#bar p{margin:0;font-size:13px;opacity:.92}
+#map{height:calc(100% - 62px)}
+.pin{border-radius:50%;color:#fff;font-weight:700;font-size:12px;text-align:center;line-height:24px;width:24px;height:24px;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.45)}
+.legend{background:rgba(255,255,255,.92);padding:6px 8px;border-radius:6px;box-shadow:0 1px 5px rgba(0,0,0,.3);font-size:12px;line-height:1.55}
+@media(max-width:700px){.legend{display:none}}
+.legend .chip{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.leaflet-popup-content{font-size:14px}
+</style>
+</head>
+<body>
+<div id="bar"><h1>Arizona Grand Canyon Trip — Map</h1><p>Core and optional stops, color-coded by day. Use the layer filter to show one day at a time. Tap a pin for timing and a Google Maps link.</p></div>
+<div id="map"></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+var COLORS={day1:"#8d5524",day2:"#1d6fb8",day3:"#e07b00",day4:"#1e8e3e"};
+var DAYLABEL={day1:"Thu Jan 21 · Phoenix → Sedona",day2:"Fri Jan 22 · Sedona → Page",day3:"Sat Jan 23 · Antelope → Grand Canyon",day4:"Sun Jan 24 · Grand Canyon → Phoenix"};
+var STOPS=[{"n": "1 \u00b7 Phoenix Sky Harbor", "d": "day1", "t": "Thu 7:15 PM arrival \u00b7 rental pickup", "q": "Phoenix+Sky+Harbor+International+Airport", "lat": 33.4373, "lng": -112.0078}, {"n": "2 \u00b7 Sedona", "d": "day1", "t": "Thu ~10 PM check-in \u00b7 hotel parked", "q": "Sedona+AZ", "lat": 34.8687, "lng": -111.761}, {"n": "1 \u00b7 Airport Mesa", "d": "day2", "t": "Fri 7:15\u20138:05 AM sunrise", "q": "Airport+Mesa+Sedona+AZ", "lat": 34.852, "lng": -111.792}, {"n": "2 \u00b7 Chapel of the Holy Cross", "d": "day2", "t": "Fri 9:00\u20139:30 AM", "q": "Chapel+of+the+Holy+Cross+Sedona+AZ", "lat": 34.831, "lng": -111.766}, {"n": "3 \u00b7 Bell Rock + Courthouse Butte", "d": "day2", "t": "Fri 9:50\u201310:30 AM \u00b7 Reel Places", "q": "Bell+Rock+Sedona+AZ", "lat": 34.8, "lng": -111.765}, {"n": "4 \u00b7 Secret Slickrock Trail", "d": "day2", "t": "Fri 10:50\u201311:25 AM \u00b7 Reel Places", "q": "Secret+Slickrock+Trail+Sedona+AZ", "lat": 34.828, "lng": -111.805}, {"n": "5 \u00b7 Amitabha Stupa (Optional swap)", "d": "day2", "t": "Optional Fri 10:50\u201311:20 AM", "q": "Amitabha+Stupa+and+Peace+Park+Sedona+AZ", "lat": 34.8755, "lng": -111.8084}, {"n": "6 \u00b7 Seven Sacred Pools (Optional swap)", "d": "day2", "t": "Optional Fri 10:30\u201311:30 AM \u00b7 Reel Places", "q": "Seven+Sacred+Pools+Sedona+AZ", "lat": 34.89, "lng": -111.786}, {"n": "7 \u00b7 Glen Canyon Dam Overlook", "d": "day2", "t": "Fri 2:45\u20133:10 PM \u00b7 Reel Places", "q": "Glen+Canyon+Dam+Bridge+Overlook+Page+AZ", "lat": 36.9356, "lng": -111.4833}, {"n": "8 \u00b7 Wahweap Overlook", "d": "day2", "t": "Fri 3:20\u20133:45 PM \u00b7 Reel Places", "q": "Wahweap+Overlook+Page+AZ", "lat": 36.969, "lng": -111.499}, {"n": "9 \u00b7 The New Wave (Optional)", "d": "day2", "t": "Optional Fri 3:20\u20134:00 PM", "q": "The+New+Wave+Page+AZ", "lat": 36.96, "lng": -111.52}, {"n": "10 \u00b7 Shell Cave (Optional)", "d": "day2", "t": "Optional Fri 3:45\u20134:15 PM \u00b7 Reel Places", "q": "Shell+Cave+Biidi+the+Arch+Page+AZ", "lat": 36.897, "lng": -111.442}, {"n": "11 \u00b7 Horseshoe Bend", "d": "day2", "t": "Fri sunset \u00b7 1.5 mi round trip \u00b7 Reel Places", "q": "Horseshoe+Bend+Page+AZ", "lat": 36.8805, "lng": -111.5161}, {"n": "1 \u00b7 Lone Rock Beach (Optional)", "d": "day3", "t": "Optional Sat 9:30\u201310:15 AM", "q": "Lone+Rock+Beach+Lake+Powell", "lat": 37.012, "lng": -111.535}, {"n": "2 \u00b7 Upper Antelope Canyon", "d": "day3", "t": "Sat late morning \u00b7 guided tour required", "q": "Upper+Antelope+Canyon+Page+AZ", "lat": 36.918, "lng": -111.458}, {"n": "3 \u00b7 Navajo Bridge + Marble Canyon", "d": "day3", "t": "Sat 2:00\u20132:30 PM \u00b7 condors \u00b7 Reel Places", "q": "Navajo+Bridge+Marble+Canyon+AZ", "lat": 36.8178, "lng": -111.6316}, {"n": "4 \u00b7 Desert View Watchtower", "d": "day3", "t": "Sat 3:45\u20134:25 PM \u00b7 Reel Places", "q": "Desert+View+Watchtower+Grand+Canyon", "lat": 36.044, "lng": -111.826}, {"n": "5 \u00b7 Lipan Point", "d": "day3", "t": "Sat 4:40\u20135:00 PM \u00b7 Reel Places", "q": "Lipan+Point+Grand+Canyon", "lat": 36.033, "lng": -111.853}, {"n": "6 \u00b7 Moran Point", "d": "day3", "t": "Sat 5:10\u20135:30 PM \u00b7 Reel Places", "q": "Moran+Point+Grand+Canyon", "lat": 36.005, "lng": -111.924}, {"n": "7 \u00b7 Grandview Point (Optional sunset)", "d": "day3", "t": "Optional Sat 5:40\u20136:00 PM", "q": "Grandview+Point+Grand+Canyon", "lat": 36.0, "lng": -111.988}, {"n": "8 \u00b7 Hopi Point (Optional sunset)", "d": "day3", "t": "Optional Sat sunset if ahead of schedule \u00b7 Reel Places", "q": "Hopi+Point+Grand+Canyon", "lat": 36.075, "lng": -112.155}, {"n": "9 \u00b7 Lees Ferry (Optional detour)", "d": "day3", "t": "Optional \u00b7 adds 1.5\u20132 hours", "q": "Lees+Ferry+Lonely+Dell+Ranch+AZ", "lat": 36.865, "lng": -111.593}, {"n": "1 \u00b7 Mather Point", "d": "day4", "t": "Sun sunrise option \u00b7 Reel Places", "q": "Mather+Point+Grand+Canyon", "lat": 36.062, "lng": -112.108}, {"n": "2 \u00b7 Yaki Point", "d": "day4", "t": "Sun sunrise option \u00b7 shuttle/walk \u00b7 Reel Places", "q": "Yaki+Point+Grand+Canyon", "lat": 36.059, "lng": -112.084}, {"n": "3 \u00b7 Yavapai Point", "d": "day4", "t": "Sun 8:45\u20139:20 AM", "q": "Yavapai+Point+Grand+Canyon", "lat": 36.065, "lng": -112.117}, {"n": "4 \u00b7 Grand Canyon Village", "d": "day4", "t": "Sun 9:30\u201310:00 AM", "q": "Grand+Canyon+Village+AZ", "lat": 36.057, "lng": -112.143}, {"n": "5 \u00b7 Maricopa Point", "d": "day4", "t": "Sun Hermit Road option \u00b7 Reel Places", "q": "Maricopa+Point+Grand+Canyon", "lat": 36.07, "lng": -112.146}, {"n": "6 \u00b7 Powell Point", "d": "day4", "t": "Sun Hermit Road option \u00b7 Reel Places", "q": "Powell+Point+Grand+Canyon", "lat": 36.073, "lng": -112.151}, {"n": "7 \u00b7 Mohave Point", "d": "day4", "t": "Sun Hermit Road option \u00b7 Reel Places", "q": "Mohave+Point+Grand+Canyon", "lat": 36.072, "lng": -112.166}, {"n": "8 \u00b7 Pima Point", "d": "day4", "t": "Sun Hermit Road option \u00b7 Reel Places", "q": "Pima+Point+Grand+Canyon", "lat": 36.072, "lng": -112.2}, {"n": "9 \u00b7 Montezuma Castle (Optional)", "d": "day4", "t": "Optional Sun 1:30\u20132:05 PM", "q": "Montezuma+Castle+National+Monument+AZ", "lat": 34.611, "lng": -111.834}, {"n": "10 \u00b7 Phoenix Sky Harbor", "d": "day4", "t": "Sun 5:11 PM flight", "q": "Phoenix+Sky+Harbor+International+Airport", "lat": 33.4373, "lng": -112.0078}];
+var map=L.map("map");
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"&copy; OpenStreetMap contributors"}).addTo(map);
+var layers={};Object.keys(DAYLABEL).forEach(function(k){layers[k]=L.layerGroup().addTo(map);});
+var bounds=[];
+STOPS.forEach(function(s){
+ var num=s.n.split(" ")[0];
+ var icon=L.divIcon({className:"",html:'<div class="pin" style="background:'+COLORS[s.d]+'">'+num+'</div>',iconSize:[24,24],iconAnchor:[12,12]});
+ var html="<b>"+s.n+"</b><br>"+s.t+'<br><a href="https://www.google.com/maps/search/?api=1&query='+s.q+'" target="_blank" rel="noopener">Open in Google Maps</a>';
+ L.marker([s.lat,s.lng],{icon:icon}).bindPopup(html).addTo(layers[s.d]);
+ bounds.push([s.lat,s.lng]);
+});
+var overlays={};Object.keys(DAYLABEL).forEach(function(k){overlays[DAYLABEL[k]]=layers[k];});
+L.control.layers(null,overlays,{collapsed:window.innerWidth<700}).addTo(map);
+var legend=L.control({position:"bottomleft"});
+legend.onAdd=function(){var div=L.DomUtil.create("div","legend");div.innerHTML=Object.keys(DAYLABEL).map(function(k){return '<span class="chip" style="background:'+COLORS[k]+'"></span>'+DAYLABEL[k];}).join("<br>");return div;};
+legend.addTo(map);
+map.fitBounds(bounds,{padding:[30,30]});
+</script>
+</body>
+</html>
