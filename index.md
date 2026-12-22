@@ -224,7 +224,7 @@ Every core and optional stop on one map: 🟤 **Thu Jan 21** (Phoenix → Sedona
 | 5:10–5:30 PM | [Moran Point](https://www.google.com/maps/search/?api=1&query=Moran+Point+Grand+Canyon) | Desert View Drive viewpoint. Reel Places stop. | [Map](https://www.google.com/maps/search/?api=1&query=Moran+Point+Grand+Canyon) |
 | <span class="optional">Optional sunset A</span> ~5:45 PM | [Hopi Point](https://www.google.com/maps/search/?api=1&query=Hopi+Point+Grand+Canyon) | Only if earlier stops run ahead of schedule; skip Grandview Point. Reel Places stop. | [Map](https://www.google.com/maps/search/?api=1&query=Hopi+Point+Grand+Canyon) |
 | <span class="optional">Optional sunset B — recommended</span> 5:40–6:00 PM | [Grandview Point](https://www.google.com/maps/search/?api=1&query=Grandview+Point+Grand+Canyon) | Sunset viewpoint; do not descend the steep Grandview Trail. Not confirmed. | [Map](https://www.google.com/maps/search/?api=1&query=Grandview+Point+Grand+Canyon) |
-| 6:00–6:35 PM | Drive to Grand Canyon Village or Tusayan | Sleep Inn Page shortlisted; not booked. | |
+| 6:00–6:35 PM | Drive to Grand Canyon Village or Tusayan | Grand Canyon Hotel and Suites shortlisted; not booked. | |
 | <span class="optional">Optional detour</span> | [Lees Ferry + Lonely Dell Ranch](https://www.google.com/maps/search/?api=1&query=Lees+Ferry+Lonely+Dell+Ranch+AZ) | Adds roughly 1.5–2 hours. Only with an earlier Antelope tour and fewer Grand Canyon viewpoints. | [Map](https://www.google.com/maps/search/?api=1&query=Lees+Ferry+Lonely+Dell+Ranch+AZ) |
 
 </div>
