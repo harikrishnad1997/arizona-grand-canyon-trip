@@ -45,7 +45,7 @@ Mostly driving and easy walks for Hari, Rajashree Chandar and Hari's dad. Must-s
 - **Route:** Phoenix → Sedona → Page → Horseshoe Bend → Upper Antelope Canyon → Navajo Bridge → Grand Canyon South Rim → Phoenix.
 - **Flights BOOKED:** United UA1983, Thu Jan 21, ORD 4:10 PM → Phoenix 7:15 PM; United UA370, Sun Jan 24, Phoenix 5:11 PM → ORD 9:45 PM. Basic Economy for three, $1,103.40 total, booked by Rajashree; confirmation is in email, not on this public page. Tickets were bought with Rajashree's United Explorer Card: all three travelers get a full-sized carry-on and priority boarding; Rajashree plus one companion get a free first checked bag each way, while the third traveler's first checked bag is $50 each way. No complimentary seat selection. **Bag plan: 3 carry-ons + 1 checked bag.**
 - **Hotels shortlisted, not booked (checked Dec 21, 2026; Fairfield-like with breakfast):** Comfort Inn Camp Verde I-17 $102.67 non-refundable / $118.91 free cancellation, 2 queen beds + breakfast, about 35 minutes south of Sedona; Sleep Inn & Suites Page $82.48 non-refundable / $90.48 free cancellation, 2 queen beds + breakfast; Grand Canyon Hotel and Suites, Tusayan, $150.14 non-refundable / $180.63 free cancellation, 2 queen beds + breakfast. Non-refundable total $335.29; free-cancellation total $390.02.
-- **Rental car:** Not booked. Book Phoenix airport pickup Thu Jan 21 at **8:00 PM** and return Sun Jan 24 at **3:30 PM**; add flight UA1983 to the reservation.
+- **Rental car BOOKED:** Phoenix Sky Harbor pickup Thu Jan 21 at **8:00 PM** and return Sun Jan 24 at **3:30 PM**. Confirmation details are kept off this public page.
 - **Upper Antelope Canyon:** Reserved Navajo-guided tour required; operator and exact time not booked. Planning assumption is a late-morning Saturday tour.
 - **Park entry:** Hari's America the Beautiful pass should cover Grand Canyon and Glen Canyon entrance fees. Horseshoe Bend parking is separate.
 - **Passport stamps:** Secondary and opportunistic — Glen Canyon / Rainbow Bridge in Page if timing permits, Grand Canyon stamps along the way, and Montezuma Castle only on the optional Sunday return.
@@ -149,7 +149,7 @@ Every core and optional stop on one map: 🟤 **Thu Jan 21** (Phoenix → Sedona
 | Time | Stop | Notes | Links |
 |---|---|---|---|
 | 4:10–7:15 PM | United UA1983, ORD → Phoenix | BOOKED. Basic Economy; confirmation in email. | [Phoenix Sky Harbor](https://www.google.com/maps/search/?api=1&query=Phoenix+Sky+Harbor+International+Airport) |
-| 7:15–8:00 PM | Rental-car pickup | Car not booked yet. | [Phoenix airport rental car center](https://www.google.com/maps/search/?api=1&query=Phoenix+Sky+Harbor+Rental+Car+Center) |
+| 7:15–8:00 PM | Rental-car pickup | Rental car booked; pickup at 8:00 PM. | [Phoenix airport rental car center](https://www.google.com/maps/search/?api=1&query=Phoenix+Sky+Harbor+Rental+Car+Center) |
 | 8:00–10:00 PM | Drive Phoenix → Sedona | About 2 hours. Driving Thursday night after arrival is the plan. | [Sedona](https://www.google.com/maps/search/?api=1&query=Sedona+AZ) |
 | ~10:00 PM | Check in and rest | Comfort Inn Camp Verde shortlisted; not booked. | |
 | <span class="optional">Optional</span> | Dinner in Phoenix before driving | Pushes Sedona arrival toward 10:45 PM. | |
@@ -291,7 +291,7 @@ Stamps are secondary on this trip. Collect them only when the stop is already co
 
 ## Know before you go {#know-before-you-go}
 
-- **Flights are booked; hotels, rental car and the Upper Antelope Canyon tour remain open.**
+- **Flights and rental car are booked; hotels and the Upper Antelope Canyon tour remain open.**
 - **Basic Economy + United Explorer Card:** no complimentary seat selection. Because the tickets were bought with Rajashree's Explorer Card, all three travelers get a full-sized carry-on and priority boarding. Rajashree plus one companion get a free first checked bag each way; the third traveler's first checked bag is $50 each way.
 - **Hotels are shortlisted, not booked:** Fairfield-like breakfast picks are Comfort Inn Camp Verde, Sleep Inn Page and Grand Canyon Hotel and Suites; $335.29 non-refundable or $390.02 with free cancellation at checked rates.
 - **Upper Antelope Canyon needs a reserved Navajo-guided tour.** The plan assumes a late-morning Saturday tour; exact operator and check-in time will move the afternoon.
@@ -314,7 +314,7 @@ Stamps are secondary on this trip. Collect them only when the stop is already co
 - [ ] Sunscreen and sunglasses
 - [ ] Phone charging cable and car charger
 - [ ] Downloaded offline maps for Sedona, Page and Grand Canyon
-- [ ] Flight confirmation email; hotel, rental-car and Antelope Canyon confirmations once booked
+- [ ] Flight and rental-car confirmation emails; hotel and Antelope Canyon confirmations once booked
 
 <script>
 document.querySelectorAll('a[href]').forEach(function (a) {
