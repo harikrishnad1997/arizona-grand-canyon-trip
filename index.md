@@ -7,7 +7,7 @@ title: Arizona Grand Canyon Trip — Jan 21–24, 2027
 
 **Four days · Thu Jan 21 – Sun Jan 24, 2027 · Phoenix → Sedona → Page → Upper Antelope Canyon → Grand Canyon → Phoenix**
 
-Mostly driving and easy walks for Hari, Rajashree Chandar and Hari's dad. Must-see places come first; NPS Passport stamps are secondary. Optional stops and swaps are labelled **Optional** and are not confirmed additions. All times are approximate Arizona time.
+Mostly driving and easy walks for Hari, Rajashree Chandar and Hari's dad. Must-see places come first; NPS Passport stamps are secondary. Optional stops and swaps are labelled **Optional** and are not confirmed additions. All times are approximate Arizona time. Day tables follow the Joshua Tree format: **Leave by** is when to leave that stop to reach the next one, and **Parking** names the lot or pullout to use.
 
 <style>
 .trip-fig { margin: 14px 0; }
@@ -18,7 +18,11 @@ Mostly driving and easy walks for Hari, Rajashree Chandar and Hari's dad. Must-s
 .photo-row .trip-fig img { height: 220px; object-fit: cover; }
 .hero-fig img { max-height: 420px; object-fit: cover; }
 .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 10px 0 18px; }
-.table-wrap table { min-width: 720px; }
+.table-wrap table { min-width: 980px; }
+.table-wrap th, .table-wrap td { vertical-align: top; }
+.table-wrap td:nth-child(1) { min-width: 230px; }
+.table-wrap td:nth-child(6) { min-width: 190px; }
+.table-wrap td:nth-child(7) { min-width: 150px; }
 .optional { color: #7a4a00; font-weight: 700; }
 .sight-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin: 12px 0 22px; }
 .sight-card { border: 1px solid #d6dee3; border-radius: 12px; overflow: hidden; background: #fff; }
@@ -155,13 +159,13 @@ Every core and optional stop on one map: 🟤 **Thu Jan 21** (Phoenix → Sedona
 
 <div class="table-wrap" markdown="1">
 
-| Time | Stop | Notes | Links |
-|---|---|---|---|
-| 4:10–7:15 PM | United UA1983, ORD → Phoenix | BOOKED. Basic Economy; confirmation in email. | [Phoenix Sky Harbor](https://www.google.com/maps/search/?api=1&query=Phoenix+Sky+Harbor+International+Airport) |
-| 7:15–8:00 PM | Rental-car pickup | Rental car booked; pickup at 8:00 PM. | [Phoenix airport rental car center](https://www.google.com/maps/search/?api=1&query=Phoenix+Sky+Harbor+Rental+Car+Center) |
-| 8:00–10:00 PM | Drive Phoenix → Sedona | About 2 hours. Driving Thursday night after arrival is the plan. | [Sedona](https://www.google.com/maps/search/?api=1&query=Sedona+AZ) |
-| ~10:00 PM | Check in and rest | Comfort Inn Camp Verde shortlisted; not booked. | |
-| <span class="optional">Optional</span> | Dinner in Phoenix before driving | Pushes Sedona arrival toward 10:45 PM. | |
+| Stop | Distance | Time | Start at stop | Leave by | Parking | Links |
+| --- | --- | --- | --- | --- | --- | --- |
+| United UA1983, ORD → Phoenix<br>*BOOKED. Basic Economy; confirmation in email.* | — | 4 hr 5 min | 4:10 PM CT | 7:15 PM | — | [Phoenix Sky Harbor](https://www.google.com/maps/search/?api=1&query=Phoenix+Sky+Harbor+International+Airport) |
+| Rental-car pickup<br>*Rental car booked.* | — | ~45 min | 7:15 PM | 8:00 PM | [Rental Car Center](https://www.google.com/maps/search/?api=1&query=Phoenix+Sky+Harbor+Rental+Car+Center) | [Map](https://www.google.com/maps/search/?api=1&query=Phoenix+Sky+Harbor+Rental+Car+Center) |
+| Drive Phoenix → Sedona<br>*Driving Thursday night after arrival is the plan.* | ~121 mi | ~2 hr | 8:00 PM | ~10:00 PM | — | [Sedona](https://www.google.com/maps/search/?api=1&query=Sedona+AZ) |
+| Check in and rest<br>*Comfort Inn Camp Verde shortlisted; not booked.* | — | overnight | ~10:00 PM | — | Hotel lot | — |
+| <span class="optional">Optional</span> Dinner in Phoenix before driving<br>*Pushes Sedona arrival toward 10:45 PM.* | — | ~45 min | after pickup | — | Restaurant lot | — |
 
 </div>
 
@@ -175,16 +179,16 @@ Every core and optional stop on one map: 🟤 **Thu Jan 21** (Phoenix → Sedona
 
 <div class="table-wrap" markdown="1">
 
-| Time | Stop | Notes | Links |
-|---|---|---|---|
-| 7:15–8:05 AM | [Airport Mesa](https://www.google.com/maps/search/?api=1&query=Airport+Mesa+Sedona+AZ) | Sunrise about 7:32 AM. Drive-up panorama. | [Map](https://www.google.com/maps/search/?api=1&query=Airport+Mesa+Sedona+AZ) · [AllTrails](https://www.alltrails.com/en-gb/trail/us/arizona/sedona-airport-loop-trail) |
-| 8:15–8:50 AM | Breakfast | Keep the morning moving; Page is a 3-hour drive. | |
-| 9:00–9:30 AM | [Chapel of the Holy Cross](https://www.google.com/maps/search/?api=1&query=Chapel+of+the+Holy+Cross+Sedona+AZ) | Short visit; parking can be tight. | [Map](https://www.google.com/maps/search/?api=1&query=Chapel+of+the+Holy+Cross+Sedona+AZ) · [AllTrails](https://www.alltrails.com/trail/us/arizona/chapel-of-the-holy-cross-observation) |
-| 9:50–10:30 AM | [Bell Rock](https://www.google.com/maps/search/?api=1&query=Bell+Rock+Sedona+AZ) + Courthouse Butte | Viewpoints and a short walk at Bell Rock's base. Reel Places stop. | [Map](https://www.google.com/maps/search/?api=1&query=Bell+Rock+Sedona+AZ) · [AllTrails](https://www.alltrails.com/trail/us/arizona/bell-rock--3?sh=ifeqoq) |
-| 10:50–11:25 AM | [Secret Slickrock Trail](https://www.google.com/maps/search/?api=1&query=Secret+Slickrock+Trail+Sedona+AZ) | Short walk to a Cathedral Rock viewpoint. Reel Places stop. | [Map](https://www.google.com/maps/search/?api=1&query=Secret+Slickrock+Trail+Sedona+AZ) · [AllTrails](https://www.alltrails.com/trail/us/arizona/secret-slick-rock-trail?u=m) |
-| <span class="optional">Optional swap</span> 10:50–11:20 AM | [Amitabha Stupa and Peace Park](https://www.google.com/maps/search/?api=1&query=Amitabha+Stupa+and+Peace+Park+Sedona+AZ) | Replace Secret Slickrock. Quiet, free and easy. Not confirmed. | [Map](https://www.google.com/maps/search/?api=1&query=Amitabha+Stupa+and+Peace+Park+Sedona+AZ) · [AllTrails](https://www.alltrails.com/trail/us/arizona/amitabha-stupa-loop?sh=kexfhb) |
-| <span class="optional">Optional swap</span> 10:30–11:30 AM | [Seven Sacred Pools / Soldier Pass Trail](https://www.google.com/maps/search/?api=1&query=Seven+Sacred+Pools+Sedona+AZ) | Replace Secret Slickrock only with an earlier start; leave Sedona by 11:45 AM at the latest. Reel Places stop. | [Map](https://www.google.com/maps/search/?api=1&query=Seven+Sacred+Pools+Sedona+AZ) · [AllTrails](https://www.alltrails.com/trail/us/arizona/seven-sacred-pools-trail?p=33721668) |
-| 11:30 AM | Leave Sedona | Drive via SR 179, I-17 and US 89. SR 89A through Oak Creek Canyon was closed as a through-route when checked. | |
+| Stop | Distance | Time | Start at stop | Leave by | Parking | Links |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Airport Mesa](https://www.google.com/maps/search/?api=1&query=Airport+Mesa+Sedona+AZ)<br>*Sunrise about 7:32 AM. Drive-up panorama.* | — | ~50 min | 7:15 AM | 8:05 AM | [Upper Airport Scenic Lookout lot ($3)](https://www.google.com/maps/search/?api=1&query=Airport+Scenic+Lookout+Sedona+AZ) | [AllTrails](https://www.alltrails.com/en-gb/trail/us/arizona/sedona-airport-loop-trail) · [Map](https://www.google.com/maps/search/?api=1&query=Airport+Mesa+Sedona+AZ) |
+| Breakfast | — | ~35 min | 8:15 AM | 8:50 AM | Restaurant/hotel lot | — |
+| [Chapel of the Holy Cross](https://www.google.com/maps/search/?api=1&query=Chapel+of+the+Holy+Cross+Sedona+AZ)<br>*Short visit; parking can be tight.* | — | ~30 min | 9:00 AM | 9:30 AM | [Chapel lot (free, ~45 spaces)](https://www.google.com/maps/search/?api=1&query=Chapel+of+the+Holy+Cross+Sedona+AZ) | [AllTrails](https://www.alltrails.com/trail/us/arizona/chapel-of-the-holy-cross-observation) · [Map](https://www.google.com/maps/search/?api=1&query=Chapel+of+the+Holy+Cross+Sedona+AZ) |
+| [Bell Rock](https://www.google.com/maps/search/?api=1&query=Bell+Rock+Sedona+AZ) + Courthouse Butte<br>*Viewpoints and a short walk at Bell Rock's base. Reel Places stop.* | ~0.5 mi | ~40 min | 9:50 AM | 10:30 AM | [Bell Rock Vista lot (America the Beautiful pass)](https://www.google.com/maps/search/?api=1&query=Bell+Rock+Vista+Trailhead+Sedona+AZ) | [AllTrails](https://www.alltrails.com/trail/us/arizona/bell-rock--3?sh=ifeqoq) · [Map](https://www.google.com/maps/search/?api=1&query=Bell+Rock+Sedona+AZ) |
+| [Secret Slickrock Trail](https://www.google.com/maps/search/?api=1&query=Secret+Slickrock+Trail+Sedona+AZ)<br>*Short walk to a Cathedral Rock viewpoint. Reel Places stop.* | ~0.8 mi | ~35 min | 10:50 AM | 11:25 AM | [Chavez Ranch Road dirt lot (~10–12 spaces)](https://www.google.com/maps/search/?api=1&query=Secret+Slickrock+Trailhead+Chavez+Ranch+Road+Sedona+AZ) | [AllTrails](https://www.alltrails.com/trail/us/arizona/secret-slick-rock-trail?u=m) · [Map](https://www.google.com/maps/search/?api=1&query=Secret+Slickrock+Trail+Sedona+AZ) |
+| <span class="optional">Optional swap</span> [Amitabha Stupa and Peace Park](https://www.google.com/maps/search/?api=1&query=Amitabha+Stupa+and+Peace+Park+Sedona+AZ)<br>*Replace Secret Slickrock. Quiet, free and easy. Not confirmed.* | ~0.5 mi | ~30 min | 10:50 AM | 11:20 AM | [On-site lot, 8:30 AM–5:00 PM (free)](https://www.google.com/maps/search/?api=1&query=Amitabha+Stupa+and+Peace+Park+Sedona+AZ) | [AllTrails](https://www.alltrails.com/trail/us/arizona/amitabha-stupa-loop?sh=kexfhb) · [Map](https://www.google.com/maps/search/?api=1&query=Amitabha+Stupa+and+Peace+Park+Sedona+AZ) |
+| <span class="optional">Optional swap</span> [Seven Sacred Pools / Soldier Pass Trail](https://www.google.com/maps/search/?api=1&query=Seven+Sacred+Pools+Sedona+AZ)<br>*Replace Secret Slickrock only with an earlier start; leave Sedona by 11:45 AM at the latest. Reel Places stop.* | ~1.0 mi | ~1 hr | 10:30 AM | 11:30 AM | [Posse Grounds Park & Ride + free shuttle](https://www.google.com/maps/search/?api=1&query=Posse+Grounds+Park+and+Ride+Sedona+AZ) | [AllTrails](https://www.alltrails.com/trail/us/arizona/seven-sacred-pools-trail?p=33721668) · [Map](https://www.google.com/maps/search/?api=1&query=Seven+Sacred+Pools+Sedona+AZ) |
+| Leave Sedona<br>*Via SR 179, I-17 and US 89. SR 89A through Oak Creek Canyon was closed as a through-route when checked.* | — | — | 11:30 AM | 11:30 AM | — | — |
 
 </div>
 
@@ -192,19 +196,16 @@ Every core and optional stop on one map: 🟤 **Thu Jan 21** (Phoenix → Sedona
 
 <div class="table-wrap" markdown="1">
 
-| Time | Stop | Notes | Links |
-|---|---|---|---|
-| 11:30 AM–2:30 PM | Drive Sedona → Page | About 3 hours via Flagstaff. | [Page](https://www.google.com/maps/search/?api=1&query=Page+AZ) |
-| 2:45–3:10 PM | [Glen Canyon Dam Bridge & Overlook](https://www.google.com/maps/search/?api=1&query=Glen+Canyon+Dam+Bridge+Overlook+Page+AZ) | Quick roadside stop. Reel Places stop. | [Map](https://www.google.com/maps/search/?api=1&query=Glen+Canyon+Dam+Bridge+Overlook+Page+AZ) · [AllTrails](https://www.alltrails.com/trail/us/arizona/glen-canyon-bridge?u=m) |
-| 3:20–3:45 PM | [Wahweap Overlook](https://www.google.com/maps/search/?api=1&query=Wahweap+Overlook+Page+AZ) or [Navajo Mountain Viewpoint](https://www.google.com/maps/search/?api=1&query=Navajo+Mountain+Viewpoint+Page+AZ) | Choose one Lake Powell viewpoint if time is tight. Reel Places stops. | [Wahweap](https://www.google.com/maps/search/?api=1&query=Wahweap+Overlook+Page+AZ) |
-| <span class="optional">Optional</span> 3:20–4:00 PM | [The New Wave](https://www.google.com/maps/search/?api=1&query=The+New+Wave+Page+AZ) | Layered sandstone near Wahweap, short walk from a roadside pullout. Not confirmed. | [Map](https://www.google.com/maps/search/?api=1&query=The+New+Wave+Page+AZ) · [AllTrails](https://www.alltrails.com/trail/us/arizona/the-new-wave-trail?p=58256765) |
-| <span class="optional">Optional</span> 3:45–4:15 PM | [Shell Cave / Biidi the Arch](https://www.google.com/maps/search/?api=1&query=Shell+Cave+Biidi+the+Arch+Page+AZ) | Short sandstone alcove behind a Page gas station. Reel Places stop. | [Map](https://www.google.com/maps/search/?api=1&query=Shell+Cave+Biidi+the+Arch+Page+AZ) |
-| <span class="optional">Optional</span> before 4:00 PM | Glen Canyon + Rainbow Bridge Passport stamps | Only if convenient in Page; do not sacrifice Horseshoe Bend for stamps. | [Carl Hayden Visitor Center](https://www.google.com/maps/search/?api=1&query=Carl+Hayden+Visitor+Center+Page+AZ) |
-| 4:45 PM | Arrive [Horseshoe Bend](https://www.google.com/maps/search/?api=1&query=Horseshoe+Bend+Page+AZ) parking | $10 per car; national-park pass does not cover parking. | [Map](https://www.google.com/maps/search/?api=1&query=Horseshoe+Bend+Page+AZ) |
-| 4:50–5:15 PM | Walk to Horseshoe Bend overlook | 1.5 miles round trip in total; about 137 ft elevation gain. | [AllTrails](https://www.alltrails.com/trail/us/arizona/horseshoe-bend-trail?u=m) |
-| 5:15–5:50 PM | Horseshoe Bend at sunset | Sunset about 5:40 PM. Reel Places stop. | |
-| 5:50–6:20 PM | Walk back | Carry a light for the return if needed. | |
-| ~6:35 PM | Dinner in Page | Sleep Inn Page shortlisted; not booked. | |
+| Stop | Distance | Time | Start at stop | Leave by | Parking | Links |
+| --- | --- | --- | --- | --- | --- | --- |
+| Drive Sedona → Page<br>*Via Flagstaff.* | ~163 mi | ~3 hr | 11:30 AM | 2:30 PM | — | [Page](https://www.google.com/maps/search/?api=1&query=Page+AZ) |
+| [Glen Canyon Dam Bridge & Overlook](https://www.google.com/maps/search/?api=1&query=Glen+Canyon+Dam+Bridge+Overlook+Page+AZ)<br>*Quick roadside stop. Reel Places stop.* | ~0.3 mi | ~25 min | 2:45 PM | 3:10 PM | [Carl Hayden Visitor Center lot (free)](https://www.google.com/maps/search/?api=1&query=Carl+Hayden+Visitor+Center+Page+AZ) | [AllTrails](https://www.alltrails.com/trail/us/arizona/glen-canyon-bridge?u=m) · [Map](https://www.google.com/maps/search/?api=1&query=Glen+Canyon+Dam+Bridge+Overlook+Page+AZ) |
+| [Wahweap Overlook](https://www.google.com/maps/search/?api=1&query=Wahweap+Overlook+Page+AZ) or [Navajo Mountain Viewpoint](https://www.google.com/maps/search/?api=1&query=Navajo+Mountain+Viewpoint+Page+AZ)<br>*Choose one Lake Powell viewpoint if time is tight. Reel Places stops.* | — | ~25 min | 3:20 PM | 3:45 PM | [Wahweap Overlook lot (free)](https://www.google.com/maps/search/?api=1&query=Wahweap+Overlook+Page+AZ) / Navajo Mountain pullout | [Wahweap](https://www.google.com/maps/search/?api=1&query=Wahweap+Overlook+Page+AZ) · [Navajo Mountain](https://www.google.com/maps/search/?api=1&query=Navajo+Mountain+Viewpoint+Page+AZ) |
+| <span class="optional">Optional</span> [The New Wave](https://www.google.com/maps/search/?api=1&query=The+New+Wave+Page+AZ)<br>*Layered sandstone near Wahweap, short walk from a roadside pullout. Not confirmed.* | ~1.3 mi | ~40 min | 3:20 PM | 4:00 PM | [Beehive Campground dirt lot (free)](https://www.google.com/maps/search/?api=1&query=Beehive+Campground+Page+AZ) | [AllTrails](https://www.alltrails.com/trail/us/arizona/the-new-wave-trail?p=58256765) · [Map](https://www.google.com/maps/search/?api=1&query=The+New+Wave+Page+AZ) |
+| <span class="optional">Optional</span> [Shell Cave / Biidi the Arch](https://www.google.com/maps/search/?api=1&query=Shell+Cave+Biidi+the+Arch+Page+AZ)<br>*Short sandstone alcove behind a Page gas station. Reel Places stop.* | ~0.3 mi | ~30 min | 3:45 PM | 4:15 PM | [Shell station dirt lot](https://www.google.com/maps/search/?api=1&query=Shell+1501+Coppermine+Road+Page+AZ) | [Map](https://www.google.com/maps/search/?api=1&query=Shell+Cave+Biidi+the+Arch+Page+AZ) |
+| <span class="optional">Optional</span> Glen Canyon + Rainbow Bridge Passport stamps<br>*Only if convenient in Page; do not sacrifice Horseshoe Bend for stamps.* | — | ~15 min | before 4:00 PM | — | [Carl Hayden Visitor Center lot (free)](https://www.google.com/maps/search/?api=1&query=Carl+Hayden+Visitor+Center+Page+AZ) | [Map](https://www.google.com/maps/search/?api=1&query=Carl+Hayden+Visitor+Center+Page+AZ) |
+| [Horseshoe Bend](https://www.google.com/maps/search/?api=1&query=Horseshoe+Bend+Page+AZ) at sunset<br>*Sunset about 5:40 PM. Reel Places stop.* | 1.5 mi | ~1 hr 35 min | 4:45 PM | 6:20 PM | [City of Page trailhead lot ($10; park pass not accepted)](https://www.google.com/maps/search/?api=1&query=Horseshoe+Bend+Parking+Page+AZ) | [AllTrails](https://www.alltrails.com/trail/us/arizona/horseshoe-bend-trail?u=m) · [Map](https://www.google.com/maps/search/?api=1&query=Horseshoe+Bend+Page+AZ) |
+| Dinner in Page<br>*Sleep Inn Page shortlisted; not booked.* | — | ~1 hr | ~6:35 PM | — | Restaurant/hotel lot | — |
 
 </div>
 
@@ -237,23 +238,22 @@ Pictures, descriptions and parking for Friday’s core sights and optional swaps
 
 <div class="table-wrap" markdown="1">
 
-| Time | Stop | Notes | Links |
-|---|---|---|---|
-| 8:30–9:30 AM | Breakfast | Relaxed morning in Page. | |
-| <span class="optional">Optional</span> 9:30–10:15 AM | [Lone Rock Beach](https://www.google.com/maps/search/?api=1&query=Lone+Rock+Beach+Lake+Powell) | Drive-on Lake Powell shoreline just over the Utah line. Stay on firm sand unless the rental has four-wheel drive. | [Map](https://www.google.com/maps/search/?api=1&query=Lone+Rock+Beach+Lake+Powell) |
-| ~10:30 AM | Upper Antelope Canyon check-in | Exact check-in depends on the operator; tour not booked yet. | [Upper Antelope Canyon](https://www.google.com/maps/search/?api=1&query=Upper+Antelope+Canyon+Page+AZ) |
-| ~11:00 AM–12:30 PM | [Upper Antelope Canyon](https://www.google.com/maps/search/?api=1&query=Upper+Antelope+Canyon+Page+AZ) | About 3/4 mile walking and about 150 return stairs. Roughly $110 per person based on prices checked. No famous light beams expected in January. | [Map](https://www.google.com/maps/search/?api=1&query=Upper+Antelope+Canyon+Page+AZ) · [AllTrails](https://www.alltrails.com/trail/us/arizona/upper-antelope-canyon--3) |
-| 12:30–1:15 PM | Lunch, fuel and restroom break | In Page before the Grand Canyon drive. | |
-| 1:15–2:00 PM | Drive Page → Navajo Bridge | Via US 89 and US 89A. | |
-| 2:00–2:30 PM | [Navajo Bridge + Marble Canyon](https://www.google.com/maps/search/?api=1&query=Navajo+Bridge+Marble+Canyon+AZ) | Walk part of the historic pedestrian bridge; look for California condors. Reel Places stop. | [Map](https://www.google.com/maps/search/?api=1&query=Navajo+Bridge+Marble+Canyon+AZ) · [AllTrails](https://www.alltrails.com/en-gb/trail/us/arizona/old-navajo-bridge) |
-| 2:30–3:45 PM | Drive to Desert View | Enter Grand Canyon National Park from the east. | |
-| 3:45–4:25 PM | [Desert View Watchtower](https://www.google.com/maps/search/?api=1&query=Desert+View+Watchtower+Grand+Canyon) | Watchtower and Desert View Point. Reel Places stop. | [Map](https://www.google.com/maps/search/?api=1&query=Desert+View+Watchtower+Grand+Canyon) · [AllTrails](https://www.alltrails.com/trail/us/arizona/desert-view-watchtower-via-visitor-center-trail?explore=true) |
-| 4:40–5:00 PM | [Lipan Point](https://www.google.com/maps/search/?api=1&query=Lipan+Point+Grand+Canyon) | Desert View Drive viewpoint. Reel Places stop. | [Map](https://www.google.com/maps/search/?api=1&query=Lipan+Point+Grand+Canyon) |
-| 5:10–5:30 PM | [Moran Point](https://www.google.com/maps/search/?api=1&query=Moran+Point+Grand+Canyon) | Desert View Drive viewpoint. Reel Places stop. | [Map](https://www.google.com/maps/search/?api=1&query=Moran+Point+Grand+Canyon) |
-| <span class="optional">Optional sunset A</span> ~5:45 PM | [Hopi Point](https://www.google.com/maps/search/?api=1&query=Hopi+Point+Grand+Canyon) | Only if earlier stops run ahead of schedule; skip Grandview Point. Reel Places stop. | [Map](https://www.google.com/maps/search/?api=1&query=Hopi+Point+Grand+Canyon) |
-| <span class="optional">Optional sunset B — recommended</span> 5:40–6:00 PM | [Grandview Point](https://www.google.com/maps/search/?api=1&query=Grandview+Point+Grand+Canyon) | Sunset viewpoint; do not descend the steep Grandview Trail. Not confirmed. | [Map](https://www.google.com/maps/search/?api=1&query=Grandview+Point+Grand+Canyon) |
-| 6:00–6:35 PM | Drive to Grand Canyon Village or Tusayan | Grand Canyon Hotel and Suites shortlisted; not booked. | |
-| <span class="optional">Optional detour</span> | [Lees Ferry + Lonely Dell Ranch](https://www.google.com/maps/search/?api=1&query=Lees+Ferry+Lonely+Dell+Ranch+AZ) | Adds roughly 1.5–2 hours. Only with an earlier Antelope tour and fewer Grand Canyon viewpoints. | [Map](https://www.google.com/maps/search/?api=1&query=Lees+Ferry+Lonely+Dell+Ranch+AZ) · [AllTrails](https://www.alltrails.com/en-gb/trail/us/arizona/lonely-dell-ranch-historic-site) |
+| Stop | Distance | Time | Start at stop | Leave by | Parking | Links |
+| --- | --- | --- | --- | --- | --- | --- |
+| Breakfast<br>*Relaxed morning in Page.* | — | ~1 hr | 8:30 AM | 9:30 AM | Hotel/restaurant lot | — |
+| <span class="optional">Optional</span> [Lone Rock Beach](https://www.google.com/maps/search/?api=1&query=Lone+Rock+Beach+Lake+Powell)<br>*Drive-on Lake Powell shoreline just over the Utah line. Stay on firm sand unless the rental has four-wheel drive.* | — | ~45 min | 9:30 AM | 10:15 AM | [Beach parking (America the Beautiful pass; firm sand only)](https://www.google.com/maps/search/?api=1&query=Lone+Rock+Beach+Parking+Lake+Powell) | [Map](https://www.google.com/maps/search/?api=1&query=Lone+Rock+Beach+Lake+Powell) |
+| [Upper Antelope Canyon](https://www.google.com/maps/search/?api=1&query=Upper+Antelope+Canyon+Page+AZ)<br>*Check-in and guided tour; operator/time not booked yet. About 3/4 mile walking and about 150 return stairs. No famous light beams expected in January.* | ~0.75 mi | ~2 hr | ~10:30 AM | 12:30 PM | Operator check-in lot (follow booking confirmation) | [AllTrails](https://www.alltrails.com/trail/us/arizona/upper-antelope-canyon--3) · [Map](https://www.google.com/maps/search/?api=1&query=Upper+Antelope+Canyon+Page+AZ) |
+| Lunch, fuel and restroom break<br>*In Page before the Grand Canyon drive.* | — | ~45 min | 12:30 PM | 1:15 PM | Restaurant lot | — |
+| Drive Page → Navajo Bridge<br>*Via US 89 and US 89A.* | ~42 mi | ~45 min | 1:15 PM | 2:00 PM | — | — |
+| [Navajo Bridge + Marble Canyon](https://www.google.com/maps/search/?api=1&query=Navajo+Bridge+Marble+Canyon+AZ)<br>*Walk part of the historic pedestrian bridge; look for California condors. Reel Places stop.* | ~0.3 mi | ~30 min | 2:00 PM | 2:30 PM | [Navajo Bridge Interpretive Center lot (free)](https://www.google.com/maps/search/?api=1&query=Navajo+Bridge+Interpretive+Center+AZ) | [AllTrails](https://www.alltrails.com/en-gb/trail/us/arizona/old-navajo-bridge) · [Map](https://www.google.com/maps/search/?api=1&query=Navajo+Bridge+Marble+Canyon+AZ) |
+| Drive to Desert View<br>*Enter Grand Canyon National Park from the east.* | ~68 mi | ~1 hr 15 min | 2:30 PM | 3:45 PM | — | — |
+| [Desert View Watchtower](https://www.google.com/maps/search/?api=1&query=Desert+View+Watchtower+Grand+Canyon)<br>*Watchtower and Desert View Point. Reel Places stop.* | ~0.5 mi | ~40 min | 3:45 PM | 4:25 PM | [Desert View lot (America the Beautiful pass)](https://www.google.com/maps/search/?api=1&query=Desert+View+Parking+Grand+Canyon) | [AllTrails](https://www.alltrails.com/trail/us/arizona/desert-view-watchtower-via-visitor-center-trail?explore=true) · [Map](https://www.google.com/maps/search/?api=1&query=Desert+View+Watchtower+Grand+Canyon) |
+| [Lipan Point](https://www.google.com/maps/search/?api=1&query=Lipan+Point+Grand+Canyon)<br>*Desert View Drive viewpoint. Reel Places stop.* | — | ~20 min | 4:40 PM | 5:00 PM | [Lipan Point viewpoint lot (pass)](https://www.google.com/maps/search/?api=1&query=Lipan+Point+Parking+Grand+Canyon) | [Map](https://www.google.com/maps/search/?api=1&query=Lipan+Point+Grand+Canyon) |
+| [Moran Point](https://www.google.com/maps/search/?api=1&query=Moran+Point+Grand+Canyon)<br>*Desert View Drive viewpoint. Reel Places stop.* | — | ~20 min | 5:10 PM | 5:30 PM | [Moran Point viewpoint lot (pass)](https://www.google.com/maps/search/?api=1&query=Moran+Point+Parking+Grand+Canyon) | [Map](https://www.google.com/maps/search/?api=1&query=Moran+Point+Grand+Canyon) |
+| <span class="optional">Optional sunset A</span> [Hopi Point](https://www.google.com/maps/search/?api=1&query=Hopi+Point+Grand+Canyon)<br>*Only if earlier stops run ahead of schedule; skip Grandview Point. Reel Places stop.* | — | ~15 min | ~5:45 PM | 6:00 PM | [Hopi Point Hermit Road lot (pass)](https://www.google.com/maps/search/?api=1&query=Hopi+Point+Parking+Grand+Canyon) | [Map](https://www.google.com/maps/search/?api=1&query=Hopi+Point+Grand+Canyon) |
+| <span class="optional">Optional sunset B — recommended</span> [Grandview Point](https://www.google.com/maps/search/?api=1&query=Grandview+Point+Grand+Canyon)<br>*Sunset viewpoint; do not descend the steep Grandview Trail. Not confirmed.* | — | ~20 min | 5:40 PM | 6:00 PM | [Grandview Point viewpoint lot (pass)](https://www.google.com/maps/search/?api=1&query=Grandview+Point+Parking+Grand+Canyon) | [Map](https://www.google.com/maps/search/?api=1&query=Grandview+Point+Grand+Canyon) |
+| Drive to Grand Canyon Village or Tusayan<br>*Grand Canyon Hotel and Suites shortlisted; not booked.* | ~25 mi | ~35 min | 6:00 PM | 6:35 PM | Hotel lot | — |
+| <span class="optional">Optional detour</span> [Lees Ferry + Lonely Dell Ranch](https://www.google.com/maps/search/?api=1&query=Lees+Ferry+Lonely+Dell+Ranch+AZ)<br>*Adds roughly 1.5–2 hours. Only with an earlier Antelope tour and fewer Grand Canyon viewpoints.* | ~1 mi | ~1 hr | — | — | [Lees Ferry / Lonely Dell lot (America the Beautiful pass)](https://www.google.com/maps/search/?api=1&query=Lonely+Dell+Ranch+Parking+AZ) | [AllTrails](https://www.alltrails.com/en-gb/trail/us/arizona/lonely-dell-ranch-historic-site) · [Map](https://www.google.com/maps/search/?api=1&query=Lees+Ferry+Lonely+Dell+Ranch+AZ) |
 
 </div>
 
@@ -279,18 +279,17 @@ Pictures, descriptions and parking for Saturday’s core sights and optional det
 
 <div class="table-wrap" markdown="1">
 
-| Time | Stop | Notes | Links |
-|---|---|---|---|
-| 7:15–8:00 AM | Sunrise at [Mather Point](https://www.google.com/maps/search/?api=1&query=Mather+Point+Grand+Canyon) or [Yaki Point](https://www.google.com/maps/search/?api=1&query=Yaki+Point+Grand+Canyon) | Sunrise about 7:35 AM. Mather is simpler; Yaki needs the shuttle or a walk. Reel Places stops. | [Mather](https://www.google.com/maps/search/?api=1&query=Mather+Point+Grand+Canyon) · [AllTrails](https://www.alltrails.com/trail/us/arizona/mather-point-via-visitor-center) |
-| 8:00–8:45 AM | Breakfast and checkout | | |
-| 8:45–9:20 AM | [Yavapai Point](https://www.google.com/maps/search/?api=1&query=Yavapai+Point+Grand+Canyon) + Geology Museum | Easy viewpoint and indoor stop. | [Map](https://www.google.com/maps/search/?api=1&query=Yavapai+Point+Grand+Canyon) · [AllTrails](https://www.alltrails.com/trail/us/arizona/yavapai-point-via-rim-trail) |
-| 9:30–10:00 AM | Grand Canyon Village overlooks | Optional: Hopi House, Lookout Studio and Kolb Studio. | [Grand Canyon Village](https://www.google.com/maps/search/?api=1&query=Grand+Canyon+Village+AZ) |
-| 10:00–11:15 AM | Hermit Road viewpoints | Choose from Maricopa, Powell, Hopi, Mohave and Pima Points. Reel Places stops. | [Hopi Point](https://www.google.com/maps/search/?api=1&query=Hopi+Point+Grand+Canyon) · [AllTrails Rim Trail](https://www.alltrails.com/trail/us/arizona/grand-canyon-rim-village-to-hermits-rest?sh=azptsr) |
-| <span class="optional">Optional</span> | Grand Canyon Passport stamps | Visitor center, Yavapai Geology Museum, Verkamp's or Kolb Studio, if convenient. | |
-| 11:30 AM | Leave Grand Canyon | Core return plan. | |
-| 11:30 AM–3:30 PM | Drive Grand Canyon → Phoenix airport | Includes a short fuel/restroom stop. | [Phoenix Sky Harbor](https://www.google.com/maps/search/?api=1&query=Phoenix+Sky+Harbor+International+Airport) |
-| 3:30 PM | Return rental car and check in | | |
-| 5:11–9:45 PM | United UA370, Phoenix → ORD | BOOKED. Basic Economy; confirmation in email. | |
+| Stop | Distance | Time | Start at stop | Leave by | Parking | Links |
+| --- | --- | --- | --- | --- | --- | --- |
+| Sunrise at [Mather Point](https://www.google.com/maps/search/?api=1&query=Mather+Point+Grand+Canyon) or [Yaki Point](https://www.google.com/maps/search/?api=1&query=Yaki+Point+Grand+Canyon)<br>*Sunrise about 7:35 AM. Mather is simpler; Yaki needs the shuttle or a walk. Reel Places stops.* | — | ~45 min | 7:15 AM | 8:00 AM | [Visitor Center Lots 1–4 for Mather (pass)](https://www.google.com/maps/search/?api=1&query=Grand+Canyon+Visitor+Center+Parking+Lots); no private parking at Yaki | [AllTrails](https://www.alltrails.com/trail/us/arizona/mather-point-via-visitor-center) · [Mather](https://www.google.com/maps/search/?api=1&query=Mather+Point+Grand+Canyon) · [Yaki](https://www.google.com/maps/search/?api=1&query=Yaki+Point+Grand+Canyon) |
+| Breakfast and checkout | — | ~45 min | 8:00 AM | 8:45 AM | Hotel lot | — |
+| [Yavapai Point](https://www.google.com/maps/search/?api=1&query=Yavapai+Point+Grand+Canyon) + Geology Museum<br>*Easy viewpoint and indoor stop.* | ~0.2 mi | ~35 min | 8:45 AM | 9:20 AM | [Yavapai Geology Museum lot (pass)](https://www.google.com/maps/search/?api=1&query=Yavapai+Geology+Museum+Parking+Grand+Canyon) | [AllTrails](https://www.alltrails.com/trail/us/arizona/yavapai-point-via-rim-trail) · [Map](https://www.google.com/maps/search/?api=1&query=Yavapai+Point+Grand+Canyon) |
+| [Grand Canyon Village overlooks](https://www.google.com/maps/search/?api=1&query=Grand+Canyon+Village+AZ)<br>*Optional: Hopi House, Lookout Studio and Kolb Studio.* | ~0.5 mi | ~30 min | 9:30 AM | 10:00 AM | [Village Lots C/D (pass)](https://www.google.com/maps/search/?api=1&query=Grand+Canyon+Village+Parking+Lot+C) | [Map](https://www.google.com/maps/search/?api=1&query=Grand+Canyon+Village+AZ) |
+| Hermit Road viewpoints<br>*Choose from Maricopa, Powell, Hopi, Mohave and Pima Points. Reel Places stops.* | short walks | ~1 hr 15 min | 10:00 AM | 11:15 AM | Each viewpoint lot on Hermit Road (pass; private cars allowed in January) | [AllTrails Rim Trail](https://www.alltrails.com/trail/us/arizona/grand-canyon-rim-village-to-hermits-rest?sh=azptsr) · [Hopi Point](https://www.google.com/maps/search/?api=1&query=Hopi+Point+Grand+Canyon) |
+| <span class="optional">Optional</span> Grand Canyon Passport stamps<br>*Visitor center, Yavapai Geology Museum, Verkamp's or Kolb Studio, if convenient.* | — | ~15 min | if convenient | — | Visitor Center / Village lots (pass) | — |
+| Drive Grand Canyon → Phoenix airport<br>*Includes a short fuel/restroom stop.* | ~234 mi | ~4 hr | 11:30 AM | 3:30 PM | — | [Phoenix Sky Harbor](https://www.google.com/maps/search/?api=1&query=Phoenix+Sky+Harbor+International+Airport) |
+| Return rental car and check in | — | ~1 hr 40 min before flight | 3:30 PM | — | [Rental Car Center](https://www.google.com/maps/search/?api=1&query=Phoenix+Sky+Harbor+Rental+Car+Center) | [Map](https://www.google.com/maps/search/?api=1&query=Phoenix+Sky+Harbor+Rental+Car+Center) |
+| United UA370, Phoenix → ORD<br>*BOOKED. Basic Economy; confirmation in email.* | — | 3 hr 34 min | 5:11 PM | 9:45 PM CT | — | — |
 
 </div>
 
@@ -300,14 +299,14 @@ Use this only if the Hermit Road section is cut. Montezuma Castle is not confirm
 
 <div class="table-wrap" markdown="1">
 
-| Time | Stop | Notes | Links |
-|---|---|---|---|
-| 10:45 AM | Leave Grand Canyon | Earlier departure than the core plan. | |
-| 10:45 AM–1:30 PM | Drive Grand Canyon → Montezuma Castle | Via Flagstaff and I-17. | |
-| <span class="optional">Optional</span> 1:30–2:05 PM | [Montezuma Castle National Monument](https://www.google.com/maps/search/?api=1&query=Montezuma+Castle+National+Monument+AZ) | Paved, mostly level 0.3-mile loop to a five-story cliff dwelling. Passport stamp available. | [Map](https://www.google.com/maps/search/?api=1&query=Montezuma+Castle+National+Monument+AZ) · [AllTrails](https://www.alltrails.com/en-gb/trail/us/arizona/montezuma-castle-national-monument-trail) |
-| 2:05–3:20 PM | Drive Montezuma Castle → Phoenix airport | | |
-| 3:20 PM | Return rental car and check in | | |
-| 5:11–9:45 PM | United UA370, Phoenix → ORD | BOOKED. Basic Economy; confirmation in email. | |
+| Stop | Distance | Time | Start at stop | Leave by | Parking | Links |
+| --- | --- | --- | --- | --- | --- | --- |
+| Leave Grand Canyon<br>*Earlier departure than the core plan.* | — | — | 10:45 AM | 10:45 AM | — | — |
+| Drive Grand Canyon → Montezuma Castle<br>*Via Flagstaff and I-17.* | ~145 mi | ~2 hr 45 min | 10:45 AM | 1:30 PM | — | — |
+| <span class="optional">Optional</span> [Montezuma Castle National Monument](https://www.google.com/maps/search/?api=1&query=Montezuma+Castle+National+Monument+AZ)<br>*Paved, mostly level 0.3-mile loop to a five-story cliff dwelling. Passport stamp available.* | 0.3 mi | ~35 min | 1:30 PM | 2:05 PM | [Visitor center lot (free; America the Beautiful pass for entry)](https://www.google.com/maps/search/?api=1&query=Montezuma+Castle+Visitor+Center+Parking) | [AllTrails](https://www.alltrails.com/en-gb/trail/us/arizona/montezuma-castle-national-monument-trail) · [Map](https://www.google.com/maps/search/?api=1&query=Montezuma+Castle+National+Monument+AZ) |
+| Drive Montezuma Castle → Phoenix airport | ~90 mi | ~1 hr 15 min | 2:05 PM | 3:20 PM | — | [Phoenix Sky Harbor](https://www.google.com/maps/search/?api=1&query=Phoenix+Sky+Harbor+International+Airport) |
+| Return rental car and check in | — | ~1 hr 50 min before flight | 3:20 PM | — | [Rental Car Center](https://www.google.com/maps/search/?api=1&query=Phoenix+Sky+Harbor+Rental+Car+Center) | [Map](https://www.google.com/maps/search/?api=1&query=Phoenix+Sky+Harbor+Rental+Car+Center) |
+| United UA370, Phoenix → ORD<br>*BOOKED. Basic Economy; confirmation in email.* | — | 3 hr 34 min | 5:11 PM | 9:45 PM CT | — | — |
 
 </div>
 
