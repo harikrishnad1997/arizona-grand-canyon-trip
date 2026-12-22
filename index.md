@@ -43,7 +43,7 @@ Mostly driving and easy walks for Hari, Rajashree Chandar and Hari's dad. Must-s
 - **Dates:** Thu Jan 21 – Sun Jan 24, 2027. No Monday return.
 - **Party:** Hari, Rajashree Chandar and Hari's dad.
 - **Route:** Phoenix → Sedona → Page → Horseshoe Bend → Upper Antelope Canyon → Navajo Bridge → Grand Canyon South Rim → Phoenix.
-- **Flights BOOKED:** United UA1983, Thu Jan 21, ORD 4:10 PM → Phoenix 7:15 PM; United UA370, Sun Jan 24, Phoenix 5:11 PM → ORD 9:45 PM. Basic Economy for three, $1,103.40 total, booked by Rajashree; confirmation is in email, not on this public page. No complimentary seat selection or full-sized carry-on.
+- **Flights BOOKED:** United UA1983, Thu Jan 21, ORD 4:10 PM → Phoenix 7:15 PM; United UA370, Sun Jan 24, Phoenix 5:11 PM → ORD 9:45 PM. Basic Economy for three, $1,103.40 total, booked by Rajashree; confirmation is in email, not on this public page. Tickets were bought with Rajashree's United Explorer Card: all three travelers get a full-sized carry-on and priority boarding; Rajashree plus one companion get a free first checked bag each way, while the third traveler's first checked bag is $50 each way. No complimentary seat selection.
 - **Hotels:** Parked for now. When resumed, price one room with two beds in Sedona, Page, and Tusayan or inside Grand Canyon National Park.
 - **Rental car:** Not booked. Planned pickup at Phoenix airport Thursday evening and return Sunday afternoon.
 - **Upper Antelope Canyon:** Reserved Navajo-guided tour required; operator and exact time not booked. Planning assumption is a late-morning Saturday tour.
@@ -292,7 +292,7 @@ Stamps are secondary on this trip. Collect them only when the stop is already co
 ## Know before you go {#know-before-you-go}
 
 - **Flights are booked; hotels, rental car and the Upper Antelope Canyon tour remain open.**
-- **Basic Economy restrictions:** no complimentary seat selection and no full-sized carry-on; personal item only unless an exception applies.
+- **Basic Economy + United Explorer Card:** no complimentary seat selection. Because the tickets were bought with Rajashree's Explorer Card, all three travelers get a full-sized carry-on and priority boarding. Rajashree plus one companion get a free first checked bag each way; the third traveler's first checked bag is $50 each way.
 - **Hotels are parked:** when resumed, price one room with two beds for three adults.
 - **Upper Antelope Canyon needs a reserved Navajo-guided tour.** The plan assumes a late-morning Saturday tour; exact operator and check-in time will move the afternoon.
 - **Upper Antelope stairs:** about 150 return stairs. Hari thinks his dad can handle them.
