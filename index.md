@@ -44,8 +44,8 @@ Mostly driving and easy walks for Hari, Rajashree Chandar and Hari's dad. Must-s
 - **Party:** Hari, Rajashree Chandar and Hari's dad.
 - **Route:** Phoenix → Sedona → Page → Horseshoe Bend → Upper Antelope Canyon → Navajo Bridge → Grand Canyon South Rim → Phoenix.
 - **Flights BOOKED:** United UA1983, Thu Jan 21, ORD 4:10 PM → Phoenix 7:15 PM; United UA370, Sun Jan 24, Phoenix 5:11 PM → ORD 9:45 PM. Basic Economy for three, $1,103.40 total, booked by Rajashree; confirmation is in email, not on this public page. Tickets were bought with Rajashree's United Explorer Card: all three travelers get a full-sized carry-on and priority boarding; Rajashree plus one companion get a free first checked bag each way, while the third traveler's first checked bag is $50 each way. No complimentary seat selection. **Bag plan: 3 carry-ons + 1 checked bag.**
-- **Hotels shortlisted, not booked (checked Dec 21, 2026):** Bell Rock Inn, Village of Oak Creek/Sedona, $109.88, king + sofa bed, free-cancellation rate available; Super 8 Page/Lake Powell, $72.01, 2 queen beds, breakfast, free cancellation; Grand Canyon Plaza Hotel, Tusayan, $113.02, 2 double beds, free cancellation. Recommended total $294.91. Strict two-bed budget alternative for Thursday is The Lodge at Cliff Castle Casino, Camp Verde, $85.80, 2 queen beds, free cancellation.
-- **Rental car:** Not booked. Planned pickup at Phoenix airport Thursday evening and return Sunday afternoon.
+- **Hotels shortlisted, not booked (checked Dec 21, 2026; Fairfield-like with breakfast):** Comfort Inn Camp Verde I-17 $102.67 non-refundable / $118.91 free cancellation, 2 queen beds + breakfast, about 35 minutes south of Sedona; Sleep Inn & Suites Page $82.48 non-refundable / $90.48 free cancellation, 2 queen beds + breakfast; Grand Canyon Hotel and Suites, Tusayan, $150.14 non-refundable / $180.63 free cancellation, 2 queen beds + breakfast. Non-refundable total $335.29; free-cancellation total $390.02.
+- **Rental car:** Not booked. Book Phoenix airport pickup Thu Jan 21 at **8:00 PM** and return Sun Jan 24 at **3:30 PM**; add flight UA1983 to the reservation.
 - **Upper Antelope Canyon:** Reserved Navajo-guided tour required; operator and exact time not booked. Planning assumption is a late-morning Saturday tour.
 - **Park entry:** Hari's America the Beautiful pass should cover Grand Canyon and Glen Canyon entrance fees. Horseshoe Bend parking is separate.
 - **Passport stamps:** Secondary and opportunistic — Glen Canyon / Rainbow Bridge in Page if timing permits, Grand Canyon stamps along the way, and Montezuma Castle only on the optional Sunday return.
@@ -151,7 +151,7 @@ Every core and optional stop on one map: 🟤 **Thu Jan 21** (Phoenix → Sedona
 | 4:10–7:15 PM | United UA1983, ORD → Phoenix | BOOKED. Basic Economy; confirmation in email. | [Phoenix Sky Harbor](https://www.google.com/maps/search/?api=1&query=Phoenix+Sky+Harbor+International+Airport) |
 | 7:15–8:00 PM | Rental-car pickup | Car not booked yet. | [Phoenix airport rental car center](https://www.google.com/maps/search/?api=1&query=Phoenix+Sky+Harbor+Rental+Car+Center) |
 | 8:00–10:00 PM | Drive Phoenix → Sedona | About 2 hours. Driving Thursday night after arrival is the plan. | [Sedona](https://www.google.com/maps/search/?api=1&query=Sedona+AZ) |
-| ~10:00 PM | Check in and rest | Bell Rock Inn shortlisted; not booked. | |
+| ~10:00 PM | Check in and rest | Comfort Inn Camp Verde shortlisted; not booked. | |
 | <span class="optional">Optional</span> | Dinner in Phoenix before driving | Pushes Sedona arrival toward 10:45 PM. | |
 
 </div>
@@ -195,7 +195,7 @@ Every core and optional stop on one map: 🟤 **Thu Jan 21** (Phoenix → Sedona
 | 4:50–5:15 PM | Walk to Horseshoe Bend overlook | 1.5 miles round trip in total; about 137 ft elevation gain. | |
 | 5:15–5:50 PM | Horseshoe Bend at sunset | Sunset about 5:40 PM. Reel Places stop. | |
 | 5:50–6:20 PM | Walk back | Carry a light for the return if needed. | |
-| ~6:35 PM | Dinner in Page | Super 8 Page shortlisted; not booked. | |
+| ~6:35 PM | Dinner in Page | Sleep Inn Page shortlisted; not booked. | |
 
 </div>
 
@@ -224,7 +224,7 @@ Every core and optional stop on one map: 🟤 **Thu Jan 21** (Phoenix → Sedona
 | 5:10–5:30 PM | [Moran Point](https://www.google.com/maps/search/?api=1&query=Moran+Point+Grand+Canyon) | Desert View Drive viewpoint. Reel Places stop. | [Map](https://www.google.com/maps/search/?api=1&query=Moran+Point+Grand+Canyon) |
 | <span class="optional">Optional sunset A</span> ~5:45 PM | [Hopi Point](https://www.google.com/maps/search/?api=1&query=Hopi+Point+Grand+Canyon) | Only if earlier stops run ahead of schedule; skip Grandview Point. Reel Places stop. | [Map](https://www.google.com/maps/search/?api=1&query=Hopi+Point+Grand+Canyon) |
 | <span class="optional">Optional sunset B — recommended</span> 5:40–6:00 PM | [Grandview Point](https://www.google.com/maps/search/?api=1&query=Grandview+Point+Grand+Canyon) | Sunset viewpoint; do not descend the steep Grandview Trail. Not confirmed. | [Map](https://www.google.com/maps/search/?api=1&query=Grandview+Point+Grand+Canyon) |
-| 6:00–6:35 PM | Drive to Grand Canyon Village or Tusayan | Super 8 Page shortlisted; not booked. | |
+| 6:00–6:35 PM | Drive to Grand Canyon Village or Tusayan | Sleep Inn Page shortlisted; not booked. | |
 | <span class="optional">Optional detour</span> | [Lees Ferry + Lonely Dell Ranch](https://www.google.com/maps/search/?api=1&query=Lees+Ferry+Lonely+Dell+Ranch+AZ) | Adds roughly 1.5–2 hours. Only with an earlier Antelope tour and fewer Grand Canyon viewpoints. | [Map](https://www.google.com/maps/search/?api=1&query=Lees+Ferry+Lonely+Dell+Ranch+AZ) |
 
 </div>
@@ -293,7 +293,7 @@ Stamps are secondary on this trip. Collect them only when the stop is already co
 
 - **Flights are booked; hotels, rental car and the Upper Antelope Canyon tour remain open.**
 - **Basic Economy + United Explorer Card:** no complimentary seat selection. Because the tickets were bought with Rajashree's Explorer Card, all three travelers get a full-sized carry-on and priority boarding. Rajashree plus one companion get a free first checked bag each way; the third traveler's first checked bag is $50 each way.
-- **Hotels are shortlisted, not booked:** Bell Rock Inn $109.88 + Super 8 Page $72.01 + Grand Canyon Plaza Hotel $113.02 = $294.91 total at checked rates.
+- **Hotels are shortlisted, not booked:** Fairfield-like breakfast picks are Comfort Inn Camp Verde, Sleep Inn Page and Grand Canyon Hotel and Suites; $335.29 non-refundable or $390.02 with free cancellation at checked rates.
 - **Upper Antelope Canyon needs a reserved Navajo-guided tour.** The plan assumes a late-morning Saturday tour; exact operator and check-in time will move the afternoon.
 - **Upper Antelope stairs:** about 150 return stairs. Hari thinks his dad can handle them.
 - **Horseshoe Bend is the longest planned walk:** 1.5 miles round trip with about 137 ft of elevation gain.
