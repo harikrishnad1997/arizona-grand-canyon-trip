@@ -7,7 +7,7 @@ title: Arizona Grand Canyon Trip — Jan 21–24, 2027
 
 **Four days · Thu Jan 21 – Sun Jan 24, 2027 · Phoenix → Sedona → Page → Upper Antelope Canyon → Grand Canyon → Phoenix**
 
-Mostly driving and easy walks for Hari, Rajashree Chandar and Hari's dad. Must-see places come first; NPS Passport stamps are secondary. Optional stops and swaps are labelled **Optional** and are not confirmed additions. All times are approximate Arizona time. Day tables follow the Joshua Tree format: **Leave by** is when to leave that stop to reach the next one, and **Parking** names the lot or pullout to use. **🚻** marks a stop with a restroom, vault toilet or portable toilet at the parking area, visitor center or check-in point.
+Mostly driving and easy walks for Hari, Rajashree Chandar and Dev (Hari's dad). Must-see places come first; NPS Passport stamps are secondary. Optional stops and swaps are labelled **Optional** and are not confirmed additions. All times are approximate Arizona time. Day tables follow the Joshua Tree format: **Leave by** is when to leave that stop to reach the next one, and **Parking** names the lot or pullout to use. **🚻** marks a stop with a restroom, vault toilet or portable toilet at the parking area, visitor center or check-in point.
 
 <style>
 .trip-fig { margin: 14px 0; }
@@ -53,7 +53,7 @@ Mostly driving and easy walks for Hari, Rajashree Chandar and Hari's dad. Must-s
 ## Trip at a glance {#trip-at-a-glance}
 
 - **Dates:** Thu Jan 21 – Sun Jan 24, 2027. No Monday return.
-- **Party:** Hari, Rajashree Chandar and Hari's dad.
+- **Party:** Hari, Rajashree Chandar and Dev (Hari's dad).
 - **Route:** Phoenix → Sedona → Page → Horseshoe Bend → Upper Antelope Canyon → Navajo Bridge → Grand Canyon South Rim → Phoenix.
 - **Flights BOOKED:** United UA1983, Thu Jan 21, ORD 4:10 PM → Phoenix 7:15 PM; United UA370, Sun Jan 24, Phoenix 5:11 PM → ORD 9:45 PM. Basic Economy for three, $1,103.40 total, booked by Rajashree; confirmation is in email, not on this public page. Tickets were bought with Rajashree's United Explorer Card: all three travelers get a full-sized carry-on and priority boarding; Rajashree plus one companion get a free first checked bag each way, while the third traveler's first checked bag is $50 each way. No complimentary seat selection. **Bag plan: 3 carry-ons + 1 checked bag.**
 - **Hotels shortlisted, not booked (checked Dec 21, 2026; Fairfield-like with breakfast):** Comfort Inn Camp Verde I-17 $102.67 non-refundable / $118.91 free cancellation, 2 queen beds + breakfast, about 35 minutes south of Sedona; Sleep Inn & Suites Page $82.48 non-refundable / $90.48 free cancellation, 2 queen beds + breakfast; Grand Canyon Hotel and Suites, Tusayan, $150.14 non-refundable / $180.63 free cancellation, 2 queen beds + breakfast. Non-refundable total $335.29; free-cancellation total $390.02.
